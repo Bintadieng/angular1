@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="boutique-angular-project">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/boutique-angular-project.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
